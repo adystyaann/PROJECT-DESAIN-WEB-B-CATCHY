@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makanan Kucing | Catchy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tambahan.css">
+  <link rel="stylesheet" href="makanan.css">
+</head>
+<body>
+  <script src="script.js"></script>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon"><img src="images/gambarhome/img-logo-remove.png" class="logo-icon" alt=""></span>
+        <h1>Catchy</h1>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ras Kucing</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="kesehatan.html">Nutrisi &amp; Kesehatan</a></li>
+        <li><a href="makanan.html" class="active">Makanan kucing</a></li>
+      </ul>
+    <div class="nav-search" style="visibility:hidden" aria-hidden="true">
+  <input type="text" id="breedSearch" class="search-box" placeholder="Cari ras kucing..." tabindex="-1">
+</div>
+    </div>
+  </header>
+
+    <!-- HERO (template sama kayak halaman Tentang) -->
+  <section class="hero about-hero" id="atas">
+    <img src="images/gambarhome/img-wpp kucing.jpg" class="hero-img" alt="">
+    <div class="hero-content">
+      <span class="hero-tag">Makanan Kucing</span>
+      <h1>Nutrisi Lengkap untuk Kucing Kesayangan</h1>
+    </div>
+  </section>
+
+  <!-- DESKRIPSI -->
+  <section class="about-section" id="intro-makanan">
+    <h2>Makanan Kucing Punya Banyak Varian</h2>
+    <p>Makanan kucing tersedia dalam banyak jenis, mulai dari makanan basah, makanan kering, sampai camilan. Tiap jenis punya tekstur, kandungan air, dan manfaat yang berbeda, jadi pilihannya perlu disesuaikan dengan usia, kondisi kesehatan, dan kebiasaan makan kucing.</p>
+    <p>Di halaman ini Catchy merangkum varian yang umum dijumpai, supaya pemilik kucing lebih mudah menentukan makanan yang pas untuk kucing kesayangannya. Untuk kucing dengan kondisi khusus, tetap konsultasikan ke dokter hewan.</p>
+  </section>
+
+  <main class="food-ad">
+
+    <section class="food-products" aria-label="Rekomendasi makanan kucing">
+      <div class="food-products__grid">
+        <article class="food-card">
+          <div class="food-card__image"><img src="images/makanan/wetfood1.jpg" alt="Makanan kucing"></div>
+          <div class="food-card__body">
+            <h2>WET FOOD</h2>
+            <p>Deskripsi singkat tentang wet food untuk memenuhi kebutuhan nutrisi kucing.</p>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-card__image"><img src="images/makanan/dryfood1.jpg" alt="Makanan kucing"></div>
+          <div class="food-card__body">
+            <h2>DRY FOOD</h2>
+            <p>Deskripsi singkat tentang dry food yang praktis untuk makanan sehari-hari.</p>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-card__image"><img src="images/makanan/snack1.jpg" alt="Makanan kucing"></div>
+          <div class="food-card__body">
+            <h2>SNACK KUCING</h2>
+            <p>Deskripsi singkat tentang snack sebagai camilan untuk kucing kesayangan.</p>
+          </div>
+        </article>
+      </div>
+      <button class="food-card__link" id="toggle-makanan" type="button" aria-expanded="false" aria-controls="daftar-makanan">Selengkapnya</button>
+
+      <div class="food-more-grid" id="daftar-makanan" hidden>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/wetfood1.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>WET FOOD PATE</h2><p>Makanan basah bertekstur lembut yang mudah dikonsumsi kucing.</p></div></article>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/wetfood2.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>WET FOOD GRAVY</h2><p>Potongan daging dengan kuah yang membantu menambah asupan cairan.</p></div></article>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/wetfood3.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>WET FOOD JELLY</h2><p>Makanan basah dengan tekstur jeli dan potongan yang menggugah selera.</p></div></article>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/dryfood2.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>DRY FOOD KITTEN</h2><p>Formula makanan kering yang ditujukan untuk kebutuhan anak kucing.</p></div></article>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/dryfood3.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>DRY FOOD ADULT</h2><p>Makanan kering untuk membantu memenuhi nutrisi kucing dewasa.</p></div></article>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/dryfood4.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>DRY FOOD SENIOR</h2><p>Pilihan makanan dengan formula yang disesuaikan untuk kucing senior.</p></div></article>
+        <article class="food-card"><div class="food-card__image"><img src="images/makanan/snack2.jpg" alt="Makanan kucing"></div><div class="food-card__body"><h2>SNACK KUCING</h2><p>Camilan untuk diberikan sesekali sebagai pelengkap makanan utama.</p></div></article>
+        <button class="food-card__close" id="tutup-makanan" type="button">Tutup</button>
+      </div>
+    </section>
+  </main>
+  <script>
+    const daftarMakanan = document.getElementById('daftar-makanan');
+    const tombolSelengkapnya = document.getElementById('toggle-makanan');
+    const tombolTutup = document.getElementById('tutup-makanan');
+
+    tombolSelengkapnya.addEventListener('click', function () {
+      daftarMakanan.hidden = false;
+      tombolSelengkapnya.setAttribute('aria-expanded', 'true');
+      daftarMakanan.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    tombolTutup.addEventListener('click', function () {
+      daftarMakanan.hidden = true;
+      tombolSelengkapnya.setAttribute('aria-expanded', 'false');
+      tombolSelengkapnya.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  </script>
+</body>
+</html>
